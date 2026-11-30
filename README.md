@@ -87,6 +87,7 @@ Consistency > Speed. 🚀
 | [0503-next-greater-element-ii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0739-daily-temperatures) |
+| [0895-maximum-frequency-stack](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0895-maximum-frequency-stack) |
 | [0907-sum-of-subarray-minimums](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -102,6 +103,7 @@ Consistency > Speed. 🚀
 | [0208-implement-trie-prefix-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0225-implement-stack-using-queues](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0731-my-calendar-ii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0731-my-calendar-ii) |
+| [0895-maximum-frequency-stack](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0895-maximum-frequency-stack) |
 | [1357-apply-discount-every-n-orders](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
@@ -236,6 +238,7 @@ Consistency > Speed. 🚀
 | [0496-next-greater-element-i](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0567-permutation-in-string) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0895-maximum-frequency-stack](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0895-maximum-frequency-stack) |
 | [0904-fruit-into-baskets](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -839,6 +842,7 @@ Consistency > Speed. 🚀
 |  |
 | ------- |
 | [0731-my-calendar-ii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0731-my-calendar-ii) |
+| [0895-maximum-frequency-stack](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0895-maximum-frequency-stack) |
 ## Enumeration
 |  |
 | ------- |
