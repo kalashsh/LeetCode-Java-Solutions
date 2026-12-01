@@ -467,6 +467,7 @@ Consistency > Speed. 🚀
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
@@ -623,6 +624,7 @@ Consistency > Speed. 🚀
 | [1004-max-consecutive-ones-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1095-find-in-mountain-array](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1095-find-in-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -718,6 +720,7 @@ Consistency > Speed. 🚀
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -850,6 +853,7 @@ Consistency > Speed. 🚀
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -863,4 +867,20 @@ Consistency > Speed. 🚀
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
