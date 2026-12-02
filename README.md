@@ -94,6 +94,7 @@ Consistency > Speed. 🚀
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1673-find-the-most-competitive-subsequence) |
 | [2104-sum-of-subarray-ranges](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2751-robot-collisions](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2751-robot-collisions) |
 ## Design
 |  |
 | ------- |
@@ -197,6 +198,7 @@ Consistency > Speed. 🚀
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2747-count-zero-request-servers](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2747-count-zero-request-servers) |
+| [2751-robot-collisions](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2751-robot-collisions) |
 | [2848-points-that-intersect-with-cars](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2848-points-that-intersect-with-cars) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -277,6 +279,7 @@ Consistency > Speed. 🚀
 | [2141-maximum-running-time-of-n-computers](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2747-count-zero-request-servers](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2747-count-zero-request-servers) |
+| [2751-robot-collisions](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2751-robot-collisions) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
@@ -731,6 +734,7 @@ Consistency > Speed. 🚀
 | [0054-spiral-matrix](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0735-asteroid-collision) |
+| [2751-robot-collisions](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2751-robot-collisions) |
 | [3360-stone-removal-game](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Newton's Method
