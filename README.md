@@ -417,6 +417,7 @@ Consistency > Speed. 🚀
 | [0572-subtree-of-another-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0572-subtree-of-another-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -436,6 +437,7 @@ Consistency > Speed. 🚀
 | [0417-pacific-atlantic-water-flow](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -577,6 +579,7 @@ Consistency > Speed. 🚀
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/0133-clone-graph) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2076-process-restricted-friend-requests](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -890,4 +893,12 @@ Consistency > Speed. 🚀
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kalashsh/LeetCode-Java-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
